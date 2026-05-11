@@ -1,0 +1,19 @@
+@font-face{
+    font-family: David;
+    src: url(ImageAssets/akbar.ttf)
+}
+h1{
+    font-family: David;
+}
+h2{ 
+    font-family: David;
+}
+p{
+    font-family: David;
+}
+dl{ 
+    font-family: David;
+}
+body{
+    background-color: violet;
+}
